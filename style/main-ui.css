@@ -1,5 +1,9 @@
 
 
+.ui-panel h1 {
+	font-family: gentium, serif;
+}
+
 a { color: var(--accent); }
 
 
