@@ -5,7 +5,7 @@ export default {
 	"repository"	: "https://github.com/ldpercy/thought-cloud/",
 	"version"		: "0.0.2_dev",
 	"status"		: "Very early dev",
-	"date"			: "2026-11-21",
+	"date"			: "2026-12-04",
 	"tag"			: ["html","css","svg","js", "🍦js", "jsdoc"],
 	"screenshot"	: [
 		{
