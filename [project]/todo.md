@@ -12,5 +12,6 @@ Todo
 Done
 ----
 
-*  html-common v0.3 for common styles
+* Simplified favicon
+* html-common v0.3 for common styles
 
